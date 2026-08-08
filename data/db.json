@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Técnico Master",
+      "email": "admin@oficina.com",
+      "role": "ADMINISTRADOR",
+      "active": true
+    },
+    {
+      "id": "u2",
+      "name": "Técnico de Bancada",
+      "email": "tecnico@oficina.com",
+      "role": "TÉCNICO",
+      "active": true
+    },
+    {
+      "id": "u3",
+      "name": "Atendente Financeiro",
+      "email": "financeiro@oficina.com",
+      "role": "FINANCEIRO",
+      "active": true
+    }
+  ],
+  "clients": [],
+  "vehicles": [],
+  "equipments": [],
+  "ordersOfService": [],
+  "quotes": [],
+  "stockItems": [],
+  "stockMovements": [],
+  "suppliers": [],
+  "purchases": [],
+  "receivables": [],
+  "payables": [],
+  "expenses": [],
+  "investments": [],
+  "auditLogs": [],
+  "settings": {
+    "name": "Metrix Auto",
+    "logoUrl": "/logo.png",
+    "cnpjCpf": "00.000.000/0001-00",
+    "address": "Av. da Eletrônica",
+    "number": "500",
+    "neighborhood": "Distrito Industrial",
+    "city": "São Paulo",
+    "state": "SP",
+    "zipCode": "01000-000",
+    "phone": "(11) 98888-7777",
+    "whatsapp": "(11) 98888-7777",
+    "email": "contato@metrixauto.com",
+    "warrantyTerms": "Garantia de 90 dias para peças e serviços prestados a partir da data de entrega, mediante apresentação deste comprovante. A garantia não cobre mau uso ou violação do lacre.",
+    "defaultNotes": "Orçamento válido por 10 dias. Obrigado pela preferência!"
+  }
+}

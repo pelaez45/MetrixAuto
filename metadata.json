@@ -1,0 +1,6 @@
+{
+  "name": "Metrix Auto - Control Integral de Reparaciones",
+  "description": "Sistema PWA completo de Gestão e Controle Integral de Reparaciones de Módulos Automotivos e Oficina.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,22 @@
+{
+  "short_name": "AutoEletrônica",
+  "name": "AutoEletrônica Pro - Gestão de Oficina",
+  "description": "Sistema PWA completo para gestão de oficina mecânica e eletrônica automotiva.",
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#041627",
+  "theme_color": "#041627",
+  "display": "standalone",
+  "orientation": "any"
+}
